@@ -1,0 +1,14 @@
+torch
+transformers
+datasets
+evaluate
+rouge-score
+open-clip-torch
+accelerate
+scikit-learn
+pandas
+numpy
+pillow
+matplotlib
+tabulate
+kaggle
