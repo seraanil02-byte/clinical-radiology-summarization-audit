@@ -1,6 +1,6 @@
 # Clinically Faithful Radiology Report Summarization (OpenI Benchmark & Audit)
 
-Research codebase supporting ongoing work on **Evidence-Grounded Radiology Report Summarization** .
+Research codebase supporting ongoing work on **Evidence-Grounded Radiology Report Summarization** 
 
 ## Overview & Key Findings
 
