@@ -1,7 +1,7 @@
 # clinical-radiology-summarization-audit
 # Clinically Faithful Radiology Report Summarization (OpenI Benchmark & Audit)
 
-Research codebase supporting ongoing work on **Evidence-Grounded Radiology Report Summarization** (in preparation for MICCAI 2027, advised by Dr. Dwarikanath Mahapatra).
+Research codebase supporting ongoing work on **Evidence-Grounded Radiology Report Summarization** 
 
 ## Overview & Key Findings
 
