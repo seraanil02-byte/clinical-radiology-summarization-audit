@@ -10,7 +10,8 @@ Research codebase supporting ongoing work on **Evidence-Grounded Radiology Repor
    - **Result:** Domain-specific **BiomedCLIP** (PubMedBERT + ViT-B/16) outperformed general-domain OpenAI CLIP across all text formulations, improving I2R R@10 from `11.0%` to `20.0%` and R2I R@10 from `13.0%` to `25.0%` on combined *Findings + Impression* text.
 
 2. **Seq2Seq Summarization & Clinical Error Taxonomy (`03_flan_t5_summarization_audit.ipynb`)**
-   - Evaluated **Lead-1 Extractive** vs. fine-tuned **FLAN-T5-Small** on *Findings $\rightarrow$ Impression* generation (`12.12%` vs. `8.35%` ROUGE-1).
+   - Evaluated **Lead-1 Extractive** vs. fine-tuned **FLAN-T5-Small** on *Findings →
+ Impression* generation (`12.12%` vs. `8.35%` ROUGE-1).
    - Conducted a 20-case clinical audit uncovering critical failure modes hidden by ROUGE: **pathological omissions** (e.g., dropping pleural effusion and atelectasis), **anatomical system confusion**, **negation inversions**, and **decoding repetition loops** triggered by de-identification tokens (`XXXX`).
 
 3. **Patient-Level Partitioning & Leakage Audit (`04_patient_split_leakage_audit.ipynb`)**
