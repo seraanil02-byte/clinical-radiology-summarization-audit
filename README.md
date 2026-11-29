@@ -15,7 +15,7 @@ Research codebase supporting ongoing work on **Evidence-Grounded Radiology Repor
 
 3. **Patient-Level Partitioning & Leakage Audit (`04_patient_split_leakage_audit.ipynb`)**
    - Enforced strict patient-level (`uid`) train/validation/test splits (`2,087 / 298 / 295` reports across `3,231` unique patients) with **0 cross-split patient overlap**.
-   - Quantified institutional template boilerplate redundancy (`31.2%` of test findings match training templates at Jaccard similarity $\ge 0.85$).
+   - Quantified institutional template boilerplate redundancy (`31.2%` of test findings match training templates at Jaccard similarity ≥ 0.85).
 
 ## Repository Structure
 - `01_clip_openi_retrieval_prototype.ipynb`: Baseline OpenAI ViT-B/32 CLIP retrieval prototype.
